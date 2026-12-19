@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-19T19:56:29.793610+00:00",
+  "checkedAt": "2026-12-19T22:44:08.984125+00:00",
   "sources": {
     "awani": {
       "url": "https://pru.astroawani.com/prn-melaka-2026/kawasan",
-      "attemptedAt": "2026-12-19T19:56:29.793610+00:00",
+      "attemptedAt": "2026-12-19T22:44:08.984125+00:00",
       "ok": true,
-      "checkedAt": "2026-12-19T19:56:29.793610+00:00",
+      "checkedAt": "2026-12-19T22:44:08.984125+00:00",
       "seats": [
         {
           "code": "N.01",
@@ -738,9 +738,9 @@
     },
     "spr": {
       "url": "https://dashboard.spr.gov.my/",
-      "attemptedAt": "2026-12-19T19:56:29.793610+00:00",
-      "ok": false,
-      "checkedAt": "2026-12-19T16:19:43.876772+00:00",
+      "attemptedAt": "2026-12-19T22:44:08.984125+00:00",
+      "ok": true,
+      "checkedAt": "2026-12-19T22:44:08.984125+00:00",
       "seats": [
         {
           "code": "N.01",
@@ -1441,7 +1441,7 @@
           "official": true
         }
       ],
-      "message": "Refresh failed; last valid snapshot retained"
+      "message": "Snapshot validated: 28 DUN / 79 candidates"
     },
     "malaysiakini": {
       "url": "https://www.malaysiakini.com/news/889120-live-d-day-for-malacca",
