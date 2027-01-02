@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2027-01-02T05:38:52.663190+00:00",
+  "checkedAt": "2027-01-02T12:38:25.672701+00:00",
   "sources": {
     "awani": {
       "url": "https://pru.astroawani.com/prn-melaka-2026/kawasan",
-      "attemptedAt": "2027-01-02T05:38:52.663190+00:00",
+      "attemptedAt": "2027-01-02T12:38:25.672701+00:00",
       "ok": true,
-      "checkedAt": "2027-01-02T05:38:52.663190+00:00",
+      "checkedAt": "2027-01-02T12:38:25.672701+00:00",
       "seats": [
         {
           "code": "N.01",
@@ -738,9 +738,9 @@
     },
     "spr": {
       "url": "https://dashboard.spr.gov.my/",
-      "attemptedAt": "2027-01-02T05:38:52.663190+00:00",
+      "attemptedAt": "2027-01-02T12:38:25.672701+00:00",
       "ok": true,
-      "checkedAt": "2027-01-02T05:38:52.663190+00:00",
+      "checkedAt": "2027-01-02T12:38:25.672701+00:00",
       "seats": [
         {
           "code": "N.01",
